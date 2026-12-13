@@ -1,0 +1,6 @@
+.list { position: relative; display: flex; gap: 4px; border-bottom: 1px solid var(--color-line); }
+.tab { cursor: pointer; border: 0; border-radius: 4px; background: none; padding: 10px 16px; font-size: 16px; font-weight: 600; color: var(--color-ink-faint); outline: none; }
+.tab:hover, .tab[data-active] { color: var(--color-ink); }
+.tab:focus-visible { box-shadow: 0 0 0 2px var(--color-fill); }
+.indicator { position: absolute; bottom: -1px; left: var(--active-tab-left); height: 2px; width: var(--active-tab-width); background: var(--color-fill); transition: left 150ms, width 150ms; }
+.panel { padding-top: 16px; font-size: 16px; color: var(--color-ink); }

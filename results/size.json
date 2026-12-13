@@ -1,0 +1,197 @@
+{
+  "node": "v26.13.1",
+  "rows": [
+    {
+      "approach": "tailwind-base-ui",
+      "variant": "full",
+      "files": [
+        "index.css",
+        "index.js"
+      ],
+      "js": {
+        "raw": 257748,
+        "gzip": 73022
+      },
+      "css": {
+        "raw": 12050,
+        "gzip": 3165
+      }
+    },
+    {
+      "approach": "tailwind-base-ui",
+      "variant": "own",
+      "files": [
+        "index.css",
+        "index.js"
+      ],
+      "js": {
+        "raw": 43895,
+        "gzip": 11241
+      },
+      "css": {
+        "raw": 12050,
+        "gzip": 3165
+      }
+    },
+    {
+      "approach": "shadcn",
+      "variant": "full",
+      "files": [
+        "index.css",
+        "index.js"
+      ],
+      "js": {
+        "raw": 191503,
+        "gzip": 52286
+      },
+      "css": {
+        "raw": 32042,
+        "gzip": 6172
+      }
+    },
+    {
+      "approach": "shadcn",
+      "variant": "own",
+      "files": [
+        "index.css",
+        "index.js"
+      ],
+      "js": {
+        "raw": 58171,
+        "gzip": 15040
+      },
+      "css": {
+        "raw": 32042,
+        "gzip": 6172
+      }
+    },
+    {
+      "approach": "panda",
+      "variant": "full",
+      "files": [
+        "index.css",
+        "index.js"
+      ],
+      "js": {
+        "raw": 244303,
+        "gzip": 71299
+      },
+      "css": {
+        "raw": 24572,
+        "gzip": 7135
+      }
+    },
+    {
+      "approach": "panda",
+      "variant": "own",
+      "files": [
+        "index.css",
+        "index.js"
+      ],
+      "js": {
+        "raw": 30541,
+        "gzip": 9740
+      },
+      "css": {
+        "raw": 24572,
+        "gzip": 7135
+      }
+    },
+    {
+      "approach": "vanilla-extract",
+      "variant": "full",
+      "files": [
+        "index.css",
+        "index.js"
+      ],
+      "js": {
+        "raw": 220140,
+        "gzip": 63353
+      },
+      "css": {
+        "raw": 3126,
+        "gzip": 1001
+      }
+    },
+    {
+      "approach": "vanilla-extract",
+      "variant": "own",
+      "files": [
+        "index.css",
+        "index.js"
+      ],
+      "js": {
+        "raw": 6440,
+        "gzip": 2188
+      },
+      "css": {
+        "raw": 3126,
+        "gzip": 1001
+      }
+    },
+    {
+      "approach": "stylex",
+      "variant": "full",
+      "files": [
+        "index.css",
+        "index.js"
+      ],
+      "js": {
+        "raw": 222330,
+        "gzip": 64572
+      },
+      "css": {
+        "raw": 5408,
+        "gzip": 1408
+      }
+    },
+    {
+      "approach": "stylex",
+      "variant": "own",
+      "files": [
+        "index.css",
+        "index.js"
+      ],
+      "js": {
+        "raw": 8650,
+        "gzip": 3107
+      },
+      "css": {
+        "raw": 5408,
+        "gzip": 1408
+      }
+    },
+    {
+      "approach": "css-modules",
+      "variant": "full",
+      "files": [
+        "index.css",
+        "index.js"
+      ],
+      "js": {
+        "raw": 218124,
+        "gzip": 62707
+      },
+      "css": {
+        "raw": 3709,
+        "gzip": 1147
+      }
+    },
+    {
+      "approach": "css-modules",
+      "variant": "own",
+      "files": [
+        "index.css",
+        "index.js"
+      ],
+      "js": {
+        "raw": 4446,
+        "gzip": 1438
+      },
+      "css": {
+        "raw": 3709,
+        "gzip": 1147
+      }
+    }
+  ]
+}

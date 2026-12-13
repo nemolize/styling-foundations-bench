@@ -1,0 +1,17 @@
+:root {
+  --color-fill: #1d4ed8;
+  --color-fill-hover: #1e40af;
+  --color-on-fill: #ffffff;
+  --color-ink: #0f172a;
+  --color-ink-faint: #94a3b8;
+  --color-line: #cbd5e1;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f1f5f9;
+  --color-surface-sunken: #e2e8f0;
+  --color-danger: #b91c1c;
+  --color-danger-surface: #fee2e2;
+  --color-danger-line: #fca5a5;
+  --color-danger-hover: #fecaca;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}

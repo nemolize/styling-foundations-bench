@@ -1,0 +1,17 @@
+.button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  border: 1px solid transparent; border-radius: var(--radius-md); font-weight: 600;
+  cursor: pointer; user-select: none; outline: none;
+}
+.button:focus-visible { box-shadow: 0 0 0 2px var(--color-fill); }
+.intent-primary { background: var(--color-fill); color: var(--color-on-fill); }
+.intent-primary:hover { background: var(--color-fill-hover); }
+.intent-secondary { background: transparent; border-color: var(--color-line); color: var(--color-ink); }
+.intent-secondary:hover { background: var(--color-surface-hover); }
+.intent-danger { background: var(--color-danger-surface); border-color: var(--color-danger-line); color: var(--color-danger); }
+.intent-danger:hover { background: var(--color-danger-hover); }
+.size-sm { font-size: 14px; padding: 6px 12px; }
+.size-md { font-size: 16px; padding: 10px 16px; }
+.size-lg { font-size: 18px; padding: 12px 24px; }
+.state-loading { opacity: 0.6; cursor: progress; }
+.state-disabled, .state-disabled:hover { background: var(--color-surface-sunken); border-color: transparent; color: var(--color-ink-faint); cursor: not-allowed; }

@@ -1,0 +1,35 @@
+{
+  "node": "v26.13.1",
+  "chromium": "159.0.8154.6",
+  "os": "Darwin 27.0.0 arm64",
+  "cpu": "Apple M2 Max, 12 cores",
+  "memoryGB": 32,
+  "idleBeforeEachRun": {
+    "min": 0.75,
+    "median": 0.79,
+    "runs": 360
+  },
+  "agent": {
+    "model": "claude-sonnet-5-5",
+    "cli": "2.1.314 (Claude Code)",
+    "runs": 90,
+    "infraErrors": 0
+  },
+  "agentHaiku": {
+    "model": "claude-haiku-5-5",
+    "cli": "2.1.346 (Claude Code)",
+    "date": "2026-12-13",
+    "runs": 90,
+    "infraErrors": 0
+  },
+  "overrideOrder": {
+    "node": "v26.13.1",
+    "date": "2026-12-13",
+    "os": "Darwin 27.2.0 arm64"
+  },
+  "mergeSize": {
+    "node": "v26.13.1",
+    "date": "2026-12-13",
+    "os": "Darwin 27.2.0 arm64"
+  }
+}

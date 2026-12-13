@@ -1,0 +1,174 @@
+{
+  "node": "v26.13.1",
+  "typescript": "6.0.3",
+  "rows": [
+    {
+      "approach": "tailwind-base-ui",
+      "typeFollowsStyles": false,
+      "axes": {
+        "size": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "intent": [
+          "primary",
+          "secondary",
+          "danger"
+        ],
+        "state": [
+          "disabled",
+          "default",
+          "loading"
+        ]
+      },
+      "axisCounts": {
+        "size": 3,
+        "intent": 3,
+        "state": 3
+      },
+      "combinations": 27,
+      "controlErrors": 0
+    },
+    {
+      "approach": "shadcn",
+      "typeFollowsStyles": false,
+      "axes": {
+        "size": [
+          "sm",
+          "lg",
+          "md"
+        ],
+        "intent": [
+          "primary",
+          "secondary",
+          "danger"
+        ],
+        "state": [
+          "disabled",
+          "default",
+          "loading"
+        ]
+      },
+      "axisCounts": {
+        "size": 3,
+        "intent": 3,
+        "state": 3
+      },
+      "combinations": 27,
+      "controlErrors": 0
+    },
+    {
+      "approach": "panda",
+      "typeFollowsStyles": true,
+      "axes": {
+        "size": [
+          "lg",
+          "md",
+          "sm"
+        ],
+        "intent": [
+          "danger",
+          "primary",
+          "secondary"
+        ],
+        "state": [
+          "default",
+          "loading",
+          "disabled"
+        ]
+      },
+      "axisCounts": {
+        "size": 3,
+        "intent": 3,
+        "state": 3
+      },
+      "combinations": 27,
+      "controlErrors": 0
+    },
+    {
+      "approach": "vanilla-extract",
+      "typeFollowsStyles": true,
+      "axes": {
+        "size": [
+          "md",
+          "lg",
+          "sm"
+        ],
+        "intent": [
+          "danger",
+          "primary",
+          "secondary"
+        ],
+        "state": [
+          "default",
+          "disabled",
+          "loading"
+        ]
+      },
+      "axisCounts": {
+        "size": 3,
+        "intent": 3,
+        "state": 3
+      },
+      "combinations": 27,
+      "controlErrors": 0
+    },
+    {
+      "approach": "stylex",
+      "typeFollowsStyles": false,
+      "axes": {
+        "size": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "intent": [
+          "primary",
+          "secondary",
+          "danger"
+        ],
+        "state": [
+          "disabled",
+          "default",
+          "loading"
+        ]
+      },
+      "axisCounts": {
+        "size": 3,
+        "intent": 3,
+        "state": 3
+      },
+      "combinations": 27,
+      "controlErrors": 0
+    },
+    {
+      "approach": "css-modules",
+      "typeFollowsStyles": false,
+      "axes": {
+        "size": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "intent": [
+          "primary",
+          "secondary",
+          "danger"
+        ],
+        "state": [
+          "disabled",
+          "default",
+          "loading"
+        ]
+      },
+      "axisCounts": {
+        "size": 3,
+        "intent": 3,
+        "state": 3
+      },
+      "combinations": 27,
+      "controlErrors": 0
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "fetched": "2026-11-17",
+  "cli": "shadcn@4.23.0",
+  "items": {
+    "button": {
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/button.json",
+      "sha256": "557e27d5d3159c338da761c5aec138dcd32d313b5a55774ea8001c3f3bfc620c"
+    },
+    "dialog": {
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/dialog.json",
+      "sha256": "0a85c31675f8269b3b1308fff0ab10d5cda1a090a550a1a74a8f7f439a92ea06"
+    },
+    "select": {
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/select.json",
+      "sha256": "a25676a80cb8ea9b90a1daad062dbbd84cafba68d72dd868f390c3bf487e230c"
+    },
+    "tabs": {
+      "url": "https://ui.shadcn.com/r/styles/new-york-v4/tabs.json",
+      "sha256": "bc6b1c115fcc9d63d8f14cecd4fcb43cd0b8b201a5d295419296fe9e0ba1623f"
+    }
+  }
+}
